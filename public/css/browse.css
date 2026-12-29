@@ -198,6 +198,7 @@ body.is-selecting.collection-page .library-results .library-row.has-thumbnail {
 
 @media (max-width: 520px) {
   .library-toolbar { display: none; }
+  body:not(.is-youtube-view, .is-selecting) .library-results .library-row,
   .collection-page .library-results .library-row.is-pinned {
     margin-left: calc(-1 * var(--library-gutter-left));
     margin-right: calc(-1 * var(--library-gutter-right));
@@ -209,7 +210,12 @@ body.is-selecting.collection-page .library-results .library-row.has-thumbnail {
   body:not(.is-youtube-view, .is-selecting) .library-results .library-row {
     grid-template-columns: minmax(0, 1fr) auto;
   }
-  body:not(.is-youtube-view, .is-selecting) .library-results .library-row:not(.is-pinned) { padding-left: 0; }
+  body:not(.is-youtube-view) .library-results .library-row:not(.is-swiping):hover {
+    border-color: transparent;
+    box-shadow: none;
+    transform: none;
+  }
+  body:not(.is-youtube-view) .library-results .library-row:not(.is-pinned, .is-selected, .is-swiping):hover { background: #f2faf5; }
   body:not(.is-youtube-view, .is-selecting) .library-results .library-row.has-thumbnail {
     grid-template-columns: 104px minmax(0, 1fr) auto;
   }
