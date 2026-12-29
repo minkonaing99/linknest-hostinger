@@ -209,6 +209,7 @@ body.is-selecting.collection-page .library-results .library-row.has-thumbnail {
   body:not(.is-youtube-view, .is-selecting) .library-results .library-row {
     grid-template-columns: minmax(0, 1fr) auto;
   }
+  body:not(.is-youtube-view, .is-selecting) .library-results .library-row:not(.is-pinned) { padding-left: 0; }
   body:not(.is-youtube-view, .is-selecting) .library-results .library-row.has-thumbnail {
     grid-template-columns: 104px minmax(0, 1fr) auto;
   }
